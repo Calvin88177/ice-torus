@@ -86,13 +86,11 @@ Arch span 16 m, rise 9 m, ice thickness 0.6 m; 12 m service gaps between rings, 
 1. **Water.** Rodwell wells (a proven polar technique: drill through the overburden, melt the ice underground with hot water, pump it up) supply ≈25 t of water a day. The heat comes from reactor waste heat.
 2. **Pumping tower.** A central mast with a riser pipe and a rotating ±95 m pipe boom. A robot on the boom connects the hose to the formwork. There is no crane and no heavy lifting.
 3. **Travelling formwork.** A centering frame below, a hinged outer clamp above, end bulkhead on the open side; the previous arch is the other side of the mould. Water fills from both feet at once, freezes from the bottom up (denser radiator fins at the feet), and a heated vent releases the 9% expansion. Then the centering drops 10 cm, rolls forward 2.5 m, and repeats.
-4. **Guidance without rails.** Two cables from a slewing ring at the tower base fix each formwork to its exact radius, like a drawing compass. For outer rings a laser rangefinder replaces the cable.
+4. **Track and drive.** Each formwork set runs on a light single-rail track anchored by spikes frozen into the ice-cemented ground; the rail fixes the radius, so no guide cables are needed. Every bogie is self-powered (hub motor + battery pack). The set moves only once per casting cycle (about one segment every ~6 sols), so the packs are recharged from the fission reactor's electrical supply while the arch freezes: the boom robot that plugs in the water hose also plugs in a charging cable.
 
 ![Travelling formwork](figures/T5_travelling_formwork.png)
 
-| | |
-| --- | --- |
-| ![Precast vs. cast-in-place arches](figures/T4_arch_options.png) | ![Compass-cable guidance](figures/T6_compass_cables.png) |
+![Precast vs. cast-in-place arches](figures/T4_arch_options.png)
 
 ![Leapfrog rails](figures/T7_leapfrog_rails.png)
 
