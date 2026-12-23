@@ -23,7 +23,7 @@ T=r"""\documentclass[11pt,a4paper]{article}
 \usepackage{parskip}
 \sisetup{per-mode=symbol,group-digits=integer,range-phrase={--},range-units=single,list-separator={, },list-final-separator={, and },list-pair-separator={ and }}
 \sloppy
-\title{Structural Integrity of an Ice Shell\\Concentric Torus Habitat in Arcadia Planitia, Mars}
+\title{Structural Integrity of an Ice Shell\\Concentric Torus Habitat in Utopia Planitia, Mars}
 \author{Concept-level calculation}
 \date{November 2026}
 \begin{document}
@@ -225,7 +225,7 @@ The horizontal force at the feet per metre of width, $H=\rho g t\, a$, is carrie
 \end{enumerate}
 
 \section{Limitations}
-The buckling model uses an effective-modulus method and two-hinged arch coefficients, not finite-element analysis. Each arch is treated as an independent strip; shell action between segments and ring curvature are ignored, so results are conservative. Creep parameters come from terrestrial glacier ice; ice frozen in bags may differ. Arcadia surface temperatures and the effect of the reflective cover should be checked with a climate model (Mars Climate Database). Sublimation from the outer face has not been calculated.
+The buckling model uses an effective-modulus method and two-hinged arch coefficients, not finite-element analysis. Each arch is treated as an independent strip; shell action between segments and ring curvature are ignored, so results are conservative. Creep parameters come from terrestrial glacier ice; ice frozen in bags may differ. The site-dependent inputs ($g$, $T_o$ and its seasonal swing, wind) are unchanged from the earlier Arcadia Planitia version of this note; surface temperatures at the provisional Utopia Planitia site (about \ang{43}~N, \ang{80.3}~E) and the effect of the reflective cover should be checked with a climate model (Mars Climate Database). Sublimation from the outer face has not been calculated. The \SI{0.6}{\metre} minimum thickness is a structural baseline giving only partial protection against galactic cosmic rays; additional shielding is treated as a separate layer, and its weight is not included here.
 
 \section*{References}
 \begin{itemize}
@@ -233,6 +233,7 @@ The buckling model uses an effective-modulus method and two-hinged arch coeffici
 \item Glen, J.\,W. (1955). The creep of polycrystalline ice. \emph{Proc.\ R.\ Soc.\ A} 228, 519--538.
 \item Petrenko, V.\,F. \& Whitworth, R.\,W. (1999). \emph{Physics of Ice}. Oxford University Press.
 \item Timoshenko, S.\,P. \& Gere, J.\,M. (1961). \emph{Theory of Elastic Stability}, 2nd ed. McGraw-Hill.
+\item Stuurman, C.\,M. et al.\ (2016). SHARAD detection and characterization of subsurface water ice deposits in Utopia Planitia, Mars. \emph{Geophys.\ Res.\ Lett.} 43, 9484--9491.
 \item Bramson, A.\,M. et al.\ (2015). Widespread excess ice in Arcadia Planitia, Mars. \emph{Geophys.\ Res.\ Lett.} 42.
 \end{itemize}
 \end{document}
