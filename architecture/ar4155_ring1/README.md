@@ -1,7 +1,7 @@
 # Ring 1 architectural drawings (ITB AR4155, Group 7)
 
 Architectural development of **Ring 1** for the ITB course *AR4155 Arsitektur Antariksa — "Membuat Hunian di Mars"*.
-Site: Utopia Planitia (39.95° N, 80.30° E). Drawings are in Indonesian, on six A1 sheets.
+Site shown on the drawings: Utopia Planitia (39.95° N, 80.30° E), as drawn for the course. The project's reference site has since moved to about 43° N, 80° E (see the main README); the drawings are unchanged. Drawings are in Indonesian, on six A1 sheets.
 
 **Status:** concept design, not for construction. Geometry follows the repo baseline (axis radius 28 m, 16 m span, 9 m rise,
 0.60 m ice, 0.10 m CO₂ gap, double inflatable membrane).

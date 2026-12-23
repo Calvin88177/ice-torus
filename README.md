@@ -64,7 +64,7 @@ Water is already the material every crewed outpost needs for drinking, oxygen an
 
 ## Design 1: a concentric ice-ring habitat on Mars
 
-**Site:** Utopia Planitia (≈40° N, 80° E), northern mid-latitudes, above thick buried ice (moved from Arcadia Planitia, which was used in the first structural report).
+**Site (provisional):** western Utopia Planitia, ≈43° N, 80° E, within the region where orbital radar maps ice-rich deposits 80–170 m thick under roughly 1–10 m of soil (Stuurman et al. 2016). The southern edge of that region is near 40° N, so the site was moved north from 39.95° N. Ice at this exact point still has to be confirmed against the SHARAD tracks and SWIM maps. (The first structural report used Arcadia Planitia.)
 
 The habitat grows outward in concentric rings around a central robotic pumping tower. Each ring is a row of whole ice arches, each 2.5 m wide, cast in place one after another. Pressurised inflatable modules sit inside the arches; the ice is an unpressurised shield and shell, so it carries only its own weight.
 
@@ -80,6 +80,8 @@ The habitat grows outward in concentric rings around a central robotic pumping t
 | Water | ≈2,400 t | ≈4,900 t | ≈7,400 t |
 
 Arch span 16 m, rise 9 m, ice thickness 0.6 m; 12 m service gaps between rings, crossed by radial corridors. Larger spans (24–32 m) for public spaces are analysed below.
+
+**Shielding:** 0.6 m is the *structural* baseline. It gives about 0.55 t/m² (55 g/cm²), which is useful against solar particle events but only partial protection against galactic cosmic rays. Long stays need additional shielding, treated as a separate layer and not included in the arch calculations; its material, thickness, support and any load it adds to the arch are not yet designed.
 
 ### How it is built
 
@@ -189,6 +191,8 @@ Ice is a poor choice near heat sources, in permanent sunlight without shading, o
 - [ ] Sublimation rate through bag materials in vacuum, sunlight and Earth infrared.
 - [ ] Real freezing time per arch on Mars, day and night; currently estimated at 5–8 days.
 - [ ] Rodwell output in Utopia Planitia ice, which may contain dust and perchlorate.
+- [ ] Ice depth, thickness and purity at the reference site (≈43° N, 80° E), from SHARAD tracks and SWIM maps.
+- [ ] Additional cosmic-ray shielding layer over the 0.6 m structural shell: material, thickness, mass and support.
 - [ ] Openings (windows, docking ports, gates) in a prestressed hoop.
 - [ ] Fragment containment for spinning test rings.
 
@@ -224,6 +228,7 @@ All numbers are concept-level estimates. The structural model uses an effective-
 ## References
 
 - Hassler, D. M. et al. (2014). Mars' surface radiation environment measured with the Mars Science Laboratory's Curiosity rover. *Science* 343.
+- Stuurman, C. M. et al. (2016). SHARAD detection and characterization of subsurface water ice deposits in Utopia Planitia, Mars. *Geophysical Research Letters* 43, 9484–9491.
 - Bramson, A. M. et al. (2015). Widespread excess ice in Arcadia Planitia, Mars. *Geophysical Research Letters* 42.
 - Cuffey, K. M. & Paterson, W. S. B. (2010). *The Physics of Glaciers*, 4th ed. Elsevier.
 - Glen, J. W. (1955). The creep of polycrystalline ice. *Proc. R. Soc. A* 228.
